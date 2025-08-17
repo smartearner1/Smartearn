@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Extra Pluse - User</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Extra Pluse</h1>
+  </header>
+
+  <main id="auth-section">
+    <div class="card">
+      <h2>Sign Up</h2>
+      <input id="signup-username" placeholder="Username">
+      <input id="signup-password" type="password" placeholder="Password">
+      <button onclick="signup()">Sign Up</button>
+    </div>
+
+    <div class="card">
+      <h2>Login</h2>
+      <input id="login-username" placeholder="Username">
+      <input id="login-password" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+    </div>
+  </main>
+
+  <main id="dashboard" style="display:none">
+    <h2>Welcome, <span id="user-name"></span></h2>
+    <p>Status: <span id="user-status"></span></p>
+    <p>Task Wallet: ₦<span id="task-balance">0</span></p>
+    <p>Referral Wallet: ₦<span id="ref-balance">0</span></p>
+
+    <div class="card">
+      <h3>Activate Account</h3>
+      <input id="coupon-input" placeholder="Enter Coupon Code">
+      <button onclick="activate()">Activate</button>
+    </div>
+
+    <div class="card">
+      <h3>Available Tasks</h3>
+      <div id="task-list"></div>
+    </div>
+
+    <div class="card">
+      <h3>Withdraw</h3>
+      <button onclick="withdraw('task')">Withdraw Tasks Money</button>
+      <button onclick="withdraw('ref')">Withdraw Referral Money</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

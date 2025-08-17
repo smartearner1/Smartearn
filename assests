@@ -1,0 +1,8 @@
+extra-pluse/
+│── index.html
+│── admin.html
+│── style.css
+│── script.js
+│── assets/
+│     ├── logo.png
+│     └── bg.jpg

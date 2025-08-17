@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Extra Pluse - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Admin Panel</h1></header>
+
+  <main id="admin-login">
+    <div class="card">
+      <h2>Login</h2>
+      <input id="admin-pass" type="password" placeholder="Enter Password">
+      <button onclick="adminLogin()">Login</button>
+    </div>
+  </main>
+
+  <main id="admin-area" style="display:none">
+    <div class="card">
+      <h3>Create Task</h3>
+      <input id="task-title" placeholder="Task Title">
+      <button onclick="createTask()">Add Task</button>
+    </div>
+
+    <div class="card">
+      <h3>Generate Coupon</h3>
+      <input id="coupon-code" placeholder="Coupon Code">
+      <button onclick="createCoupon()">Create</button>
+    </div>
+
+    <div class="card">
+      <h3>Task Submissions</h3>
+      <div id="submissions"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
